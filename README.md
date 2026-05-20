@@ -10,6 +10,12 @@
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![Rust](https://img.shields.io/badge/Rust-stable-000000?logo=rust&logoColor=white)](https://www.rust-lang.org)
 
+<br />
+
+<img src="docs/screenshots/workspace.png" alt="tmuxclone — a single window split into two code editors, a live terminal, and a project file tree" width="100%" />
+
+<sub><i>One tab, a recursive tree of panes — two CodeMirror editors, a live PTY terminal, and the project file tree, all in one window.</i></sub>
+
 </div>
 
 ---
